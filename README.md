@@ -1,10 +1,16 @@
 # atlas-119-rp2a03-synth
 
-Register-level NES RP2A03 + Konami VRC6 + Sunsoft 5B expansion audio chip emulator
+**Expansion pulse** · Layer console pulse, triangle and noise channels.
+
+![Atlas 119 Expansion pulse CLAP editor with Duty, Sub, Saw and Hiss controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [PurpBatBoi/RP2A03_synth](https://github.com/PurpBatBoi/RP2A03_synth) (WTFPL) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Register-level NES RP2A03 + Konami VRC6 + Sunsoft 5B expansion audio chip emulator
 
 ## Download (Linux & macOS CLAP)
 
