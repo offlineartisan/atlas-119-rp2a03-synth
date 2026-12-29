@@ -1,6 +1,6 @@
 [package]
 name = "atlas-119-rp2a03-synth"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Register-level NES RP2A03 + Konami VRC6 + Sunsoft 5B expansion audio chip emulator"
